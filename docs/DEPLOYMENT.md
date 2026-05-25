@@ -21,6 +21,8 @@ Required:
 - `DB_NAME`
 - `AUTH_SECRET`
 
+For Vercel, do not use `127.0.0.1` or `localhost` for `DB_HOST`. The app runs on Vercel's servers, so the database must be a hosted MySQL instance that accepts external connections, such as PlanetScale, Aiven, Railway, or another managed MySQL provider. Add the hosted database values in Vercel Project Settings > Environment Variables.
+
 Optional:
 
 - `NEXT_PUBLIC_GOOGLE_CLIENT_ID`
